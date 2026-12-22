@@ -1,9 +1,10 @@
 # Merge the four look sandboxes back into the main bridge folder, by owned files.
 # Backs up main first (backup/bridge_<time>/), copies each sandbox's owned files, reports which owned files are
-# missing or unchanged. Usage: python scripts/bridge_merge.py [cam,world,char,post]
+# missing or unchanged. Usage: python3 scripts/bridge_merge.py [cam,world,mat,char,post]
+# Set REMOTION_PROJECT to override the default (current working directory).
 import os, shutil, sys, time, filecmp
 
-ROOT = os.path.expanduser("your Remotion project")
+ROOT = os.path.abspath(os.environ.get("REMOTION_PROJECT", os.getcwd()))
 MAIN = os.path.join(ROOT, "src/videos/bridge")
 OWN = {  # round 2 ownership (round 1: world also owned paint/build, post owned grade)
     "cam": ["story.ts"],
