@@ -1,0 +1,144 @@
+{
+  "project": {
+    "series_id": "bir-kat-yukari",
+    "series_name": "Bir Kat Yukarı",
+    "default_style_profile": "psychological-thriller",
+    "fps": 30,
+    "single_narrator_only": true,
+    "narrator_voice_id": "narrator_main",
+    "captions_enabled_override": null,
+    "hardware_profile": {
+      "profile_name": "rtx-4070-laptop",
+      "vram_gb": 8.0,
+      "ram_gb": 32.0,
+      "preview_width": 540,
+      "preview_height": 960,
+      "final_width": 1080,
+      "final_height": 1920,
+      "allow_2k_export": true,
+      "staged_render": true,
+      "enable_cache": true,
+      "never_auto_delete_outputs": true,
+      "min_free_disk_gb": 10.0
+    }
+  },
+  "style": {
+    "style_id": "psychological-thriller",
+    "name": "Psikolojik Gerilim",
+    "captions_enabled_default": false,
+    "lighting_preset": "night_warm_violet",
+    "pacing": "slow",
+    "camera_language": ["establishing", "medium", "closeup", "ots"],
+    "allow_film_grain": false,
+    "audio_mood": "tense_drone"
+  },
+  "characters": {
+    "hero": {
+      "character_id": "hero",
+      "name": "Anlatıcı",
+      "skin_color": "#f2dec3",
+      "hair_color": "#4d3426",
+      "hair_style": "swoop_brown",
+      "ink_color": "#241726",
+      "face_mode": "flat",
+      "head_height_ratio": 0.285,
+      "head_hw_ratio": 0.94,
+      "limb_thickness_ratio": 0.055,
+      "allow_blush": false,
+      "allow_eye_highlights": false,
+      "supported_angles": ["front", "back", "side", "three_quarter"],
+      "default_outfit_id": "jacket_teal",
+      "outfits": {
+        "jacket_teal": {
+          "outfit_id": "jacket_teal",
+          "primary_color": "#2f5f6d",
+          "secondary_color": "#ece9e1",
+          "description": "Petrol yeşili ceket ve beyaz tişört",
+          "accessories": ["phone"]
+        },
+        "morning_tank": {
+          "outfit_id": "morning_tank",
+          "primary_color": "#ece9e1",
+          "secondary_color": "",
+          "description": "Beyaz atlet (sabah yatak sahnesi)",
+          "accessories": []
+        }
+      },
+      "immutable_traits": ["flat_skin_tone", "swoop_brown_hair", "stick_limbs", "dot_hands"]
+    },
+    "caretaker": {
+      "character_id": "caretaker",
+      "name": "Apartman Görevlisi",
+      "skin_color": "#f2dec3",
+      "hair_color": "#7b7f86",
+      "hair_style": "grey_with_cap",
+      "ink_color": "#241726",
+      "face_mode": "flat",
+      "default_outfit_id": "work_vest",
+      "outfits": {
+        "work_vest": {
+          "outfit_id": "work_vest",
+          "primary_color": "#485263",
+          "secondary_color": "#e0d8c8",
+          "description": "Lacivert iş yeleği ve kasket",
+          "accessories": ["flat_cap", "mustache"]
+        }
+      },
+      "immutable_traits": ["flat_skin_tone", "grey_mustache", "flat_cap"]
+    }
+  },
+  "locations": {
+    "apartment_exterior": {
+      "location_id": "apartment_exterior",
+      "name": "Apartman Dış Cephe",
+      "floor_count": 6,
+      "door_numbers": {"main_entrance": "G"},
+      "fixed_props": ["streetlamp", "entrance_canopy"],
+      "lighting_anchors": ["moon", "window_glow", "streetlamp"]
+    },
+    "elevator": {
+      "location_id": "elevator",
+      "name": "Eski Asansör",
+      "floor_count": 6,
+      "door_numbers": {},
+      "fixed_props": ["cracked_mirror", "brass_panel_with_7", "floor_display"],
+      "lighting_anchors": ["ceiling_lamp", "button_7_glow"]
+    },
+    "hallway": {
+      "location_id": "hallway",
+      "name": "6. Kat Koridoru",
+      "floor_count": 6,
+      "door_numbers": {"apt_hero": "6B"},
+      "fixed_props": ["runner_carpet", "striped_wallpaper", "ceiling_lamps"],
+      "lighting_anchors": ["yellow_lamps", "tv_leak_under_6b"]
+    },
+    "living_room": {
+      "location_id": "living_room",
+      "name": "Daire 6B Salonu",
+      "door_numbers": {"apt_hero": "6B"},
+      "fixed_props": ["armchair", "tv_right"],
+      "lighting_anchors": ["tv_blue_glow"]
+    },
+    "bedroom": {
+      "location_id": "bedroom",
+      "name": "Daire 6B Yatak Odası",
+      "door_numbers": {},
+      "fixed_props": ["bed", "window", "duvet"],
+      "lighting_anchors": ["morning_window_light"]
+    },
+    "lobby": {
+      "location_id": "lobby",
+      "name": "Apartman Giriş Lobisi",
+      "door_numbers": {},
+      "fixed_props": ["mailboxes", "potted_plant"],
+      "lighting_anchors": ["daylight"]
+    },
+    "stairwell": {
+      "location_id": "stairwell",
+      "name": "Merdiven Boşluğu",
+      "door_numbers": {},
+      "fixed_props": ["steps", "handrail"],
+      "lighting_anchors": ["evening_sconce"]
+    }
+  }
+}

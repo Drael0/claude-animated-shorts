@@ -8,7 +8,7 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 vid, out = sys.argv[1], sys.argv[2]
-meta = json.load(open(sys.argv[3])) if len(sys.argv) > 3 else {}
+meta = json.load(open(sys.argv[3], encoding="utf-8")) if len(sys.argv) > 3 else {}
 shots = meta.get("shots", [])
 planned = set()
 for a, b in meta.get("xfade", []) + meta.get("planned", []) + ([meta["flash"]] if "flash" in meta else []):
@@ -16,7 +16,7 @@ for a, b in meta.get("xfade", []) + meta.get("planned", []) + ([meta["flash"]] i
 for s in shots:
     planned.update((s["a"] - 1, s["a"]))
 os.makedirs(out, exist_ok=True)
-run = lambda *a: subprocess.run(a, capture_output=True, text=True)
+run = lambda *a: subprocess.run(a, capture_output=True, text=True, encoding="utf-8", errors="replace")
 R = []
 
 pr = json.loads(run("ffprobe", "-v", "error", "-show_entries", "stream=codec_type,codec_name,width,height,r_frame_rate,nb_frames,sample_rate,channels:format=duration", "-of", "json", vid).stdout)

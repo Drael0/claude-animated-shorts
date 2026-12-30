@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "description": "Verified local CC0/royalty-free stock SFX cache manifest.",
+  "entries": {
+    "elevator_button_click": {
+      "tag": "elevator_button_click",
+      "surface": null,
+      "file": "elevator_button_click_fs719432.mp3",
+      "source": "freesound",
+      "source_id": "719432",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "duration_s": 0.7,
+      "attribution": "Elevator_ButtonPress_Take1 by BaggoNotes (Freesound #719432)"
+    },
+    "elevator_door_open": {
+      "tag": "elevator_door_open",
+      "surface": null,
+      "file": "elevator_door_open_fs432312.mp3",
+      "source": "freesound",
+      "source_id": "432312",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "duration_s": 0.928,
+      "attribution": "Elevator Door Latch by gamedog74 (Freesound #432312)"
+    },
+    "tv_static": {
+      "tag": "tv_static",
+      "surface": null,
+      "file": "tv_static_fs585861.mp3",
+      "source": "freesound",
+      "source_id": "585861",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "duration_s": 3.835,
+      "attribution": "Estática Televisor [T.V Satatic] by SmirnoffLulo (Freesound #585861)"
+    },
+    "phone_notification_vibrate": {
+      "tag": "phone_notification_vibrate",
+      "surface": null,
+      "file": "phone_notification_vibrate_fs476836.mp3",
+      "source": "freesound",
+      "source_id": "476836",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "duration_s": 0.656,
+      "attribution": "phone short buzz by richwise (Freesound #476836)"
+    },
+    "sub_bass_impact": {
+      "tag": "sub_bass_impact",
+      "surface": null,
+      "file": "sub_bass_impact_fs746474.mp3",
+      "source": "freesound",
+      "source_id": "746474",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "duration_s": 3.472,
+      "attribution": "Riser Hit sfx 069 by AudioPapkin (Freesound #746474)"
+    },
+    "door_wood_creak": {
+      "tag": "door_wood_creak",
+      "surface": null,
+      "file": "door_wood_creak_fs213394.mp3",
+      "source": "freesound",
+      "source_id": "213394",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "duration_s": 0.741,
+      "attribution": "DoorLatchClick.wav by chewiesmissus (Freesound #213394)",
+      "query_version": 2,
+      "blacklist": [
+        "588509"
+      ]
+    },
+    "elevator_hum": {
+      "tag": "elevator_hum",
+      "surface": null,
+      "file": "elevator_hum_fs316873.mp3",
+      "source": "freesound",
+      "source_id": "316873",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "duration_s": 6.996,
+      "attribution": "The Deep Elevator.wav by Arcadium1 (Freesound #316873)"
+    },
+    "elevator_ding": {
+      "tag": "elevator_ding",
+      "surface": null,
+      "file": "elevator_ding_fs571511.mp3",
+      "source": "freesound",
+      "source_id": "571511",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "duration_s": 0.683,
+      "attribution": "Soft-Notifications - Bell - LowDing.mp3 by LegitCheese (Freesound #571511)"
+    },
+    "footstep::carpet": {
+      "tag": "footstep",
+      "surface": "carpet",
+      "file": "footstep__carpet_fs843636.mp3",
+      "source": "freesound",
+      "source_id": "843636",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "duration_s": 0.639,
+      "attribution": "SFX_footstep_walk_carpet_dry_0_v2 by kevinklang (Freesound #843636)"
+    },
+    "elevator_door_slam": {
+      "tag": "elevator_door_slam",
+      "surface": null,
+      "file": "elevator_door_slam_fs48980.mp3",
+      "source": "freesound",
+      "source_id": "48980",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "duration_s": 1.203,
+      "attribution": "Metal Door Slam_SoundSmith.wav by Lunardrive (Freesound #48980)"
+    },
+    "fluorescent_hum": {
+      "tag": "fluorescent_hum",
+      "surface": null,
+      "file": "fluorescent_hum_fs474312.mp3",
+      "source": "freesound",
+      "source_id": "474312",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "duration_s": 3.856,
+      "attribution": "Fluorescent light buzzing by Rvgerxini (Freesound #474312)"
+    },
+    "tv_muffled": {
+      "tag": "tv_muffled",
+      "surface": null,
+      "file": "tv_muffled_fs67648.mp3",
+      "source": "freesound",
+      "source_id": "67648",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "duration_s": 0.72,
+      "attribution": "\"Movement Right There\" - Soldier Radio Talk by qubodup (Freesound #67648)",
+      "query_version": 2,
+      "blacklist": [
+        "585861"
+      ]
+    },
+    "room_tone": {
+      "tag": "room_tone",
+      "surface": null,
+      "file": "room_tone_fs472679.mp3",
+      "source": "freesound",
+      "source_id": "472679",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "duration_s": 19.493,
+      "attribution": "Low Room Tone.wav by tvilgiat (Freesound #472679)",
+      "query_version": 1,
+      "blacklist": []
+    },
+    "dark_riser": {
+      "tag": "dark_riser",
+      "surface": null,
+      "file": "dark_riser_fs792945.mp3",
+      "source": "freesound",
+      "source_id": "792945",
+      "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "duration_s": 6.545,
+      "attribution": "Fear Riser 2_FX with Verb by NickSamples (Freesound #792945)",
+      "query_version": 1,
+      "blacklist": []
+    }
+  }
+}

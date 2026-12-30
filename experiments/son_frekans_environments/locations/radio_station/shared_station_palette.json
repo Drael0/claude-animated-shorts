@@ -1,0 +1,38 @@
+{
+  "location_group": "radio_station",
+  "schema_version": "1.0",
+  "aesthetic_notes": "Lived-in, aging analog broadcast facility — worn wood, olive-slate acoustic paneling, brushed brass/bakelite hardware, muted warm tungsten task light vs cold rainy night glass. NOT ruined/abandoned rubble.",
+  "palette": {
+    "wall_upper": "#2E3741",
+    "wall_acoustic_panel": "#252E37",
+    "wall_wainscot": "#38302A",
+    "baseboard": "#1D1816",
+    "ceiling": "#1A2028",
+    "floor_wood": "#2A2420",
+    "floor_mat": "#22272E",
+    "console_top": "#574030",
+    "console_bevel": "#70533E",
+    "console_body": "#2F2A27",
+    "metal_dark": "#23282E",
+    "metal_muted": "#3B434B",
+    "brass_aged": "#BFA064",
+    "bakelite": "#1D1F22",
+    "tape_reel_silver": "#8E969E",
+    "dial_mint": "#86E2CD",
+    "amber_warm": "#F4BE6A",
+    "on_air_red": "#D94B43",
+    "sky_top": "#0C1826",
+    "sky_mid": "#1C3044",
+    "sky_bot": "#30495C",
+    "city_far": "#172736",
+    "city_near": "#0B131C",
+    "city_win_warm": "#D9B878",
+    "city_win_cool": "#8CBCD4"
+  },
+  "material_defaults": {
+    "roughness": 0.90,
+    "metalness": 0.0,
+    "painterly_wash": 0.24,
+    "hatch_opacity": 0.12
+  }
+}

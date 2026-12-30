@@ -1,0 +1,18 @@
+{
+  "height_meters": 1.78,
+  "shoulder_half_w": 78,
+  "torso_top_y": 556,
+  "torso_bot_y": 270,
+  "head_w": 66,
+  "head_h": 82,
+  "upper_arm_len": 104,
+  "forearm_len": 64,
+  "leg_len": 266,
+  "build": "lean_young_adult",
+  "posture_lean_deg": 2.5,
+  "jaw_style": "tapered_sculpted",
+  "canvas_w": 680,
+  "canvas_h": 980,
+  "anchor_x": 340,
+  "anchor_y": 930
+}

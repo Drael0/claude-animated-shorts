@@ -1,0 +1,40 @@
+{
+  "schema_version": "2.0",
+  "character_id": "aras",
+  "display_name": "Aras",
+  "base_identity_ref": "../son_frekans/aras_character_sheet.json",
+  "role": "protagonist",
+  "series": "son_frekans_experiment",
+  "identity_preservation": {
+    "kept_from_iter1": [
+      "dark_tousled_side_part_hair_with_forehead_tuft",
+      "olive_charcoal_utility_jacket_over_dark_slate_tee",
+      "alert_uneasy_three_quarter_right_listening_pose",
+      "left_hand_resting_on_desk_right_hand_near_radio_dial"
+    ],
+    "upgraded_in_iter2": [
+      "sculpted_jawline_and_cheek_plane_replacing_round_balloon_head",
+      "subtle_nose_bridge_shadow_and_upper_eyelid_creases",
+      "layered_hair_locks_with_tapered_ink_and_rim_highlights",
+      "detailed_jacket_collar_flap_pocket_stitching_and_sleeve_cuffs",
+      "separate_foreground_right_hand_layer_preventing_radio_occlusion"
+    ]
+  },
+  "proportions": {
+    "height_meters": 1.78,
+    "canvas_w": 760,
+    "canvas_h": 980,
+    "anchor_x": 360,
+    "anchor_y": 930
+  },
+  "shared_pose": {
+    "angle": "three_quarter_right",
+    "facing": 1,
+    "emotion": "uneasy_alert",
+    "gaze_target": "vintage_radio_dial",
+    "head_tilt_deg": 4.2,
+    "torso_lean_deg": 3.5,
+    "world_position": [-0.28, 0.0, -0.74],
+    "rotation_y": 0.0
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "character_id": "aras",
+  "display_name": "Aras",
+  "role": "protagonist",
+  "series": "son_frekans_experiment",
+  "identity_notes": "New experiment protagonist rendered with the existing engine rig conventions (clean 2D character plane inside Three.js 2.5D world). No external image generators used.",
+  "proportions": {
+    "height_meters": 1.76,
+    "head_to_body_ratio": 0.28,
+    "shoulder_width_ratio": 0.44,
+    "canvas_w": 720,
+    "canvas_h": 920,
+    "anchor_x": 360,
+    "anchor_y": 870
+  },
+  "visual_identity": {
+    "hair": "dark_tousled_side_part_with_forehead_tuft",
+    "skin_tone_base": "#D9C3AE",
+    "hair_color_base": "#1E1918",
+    "eyes": "dark_alert_oval_with_subtle_under_eye_tension",
+    "brows": "expressive_slightly_furrowed_alert",
+    "outfit": {
+      "type": "utility_overshirt_over_dark_tee",
+      "outer_base": "#3B4A4A",
+      "inner_base": "#23262E",
+      "pants_base": "#1D2026"
+    },
+    "signature_props": ["none_held_hands_interacting_with_desk_and_radio"]
+  },
+  "shared_pose": {
+    "angle": "three_quarter_right",
+    "facing": 1,
+    "emotion": "uneasy_alert",
+    "gaze_target": "vintage_radio_dial",
+    "gaze_vec": [0.76, 0.22],
+    "left_hand": "resting_on_desk_edge",
+    "right_hand": "raised_near_radio_tuning_dial",
+    "head_tilt_deg": 4.5,
+    "torso_lean_deg": 3.0,
+    "world_position": [-0.22, 0.0, -0.78],
+    "rotation_y": 0.0
+  }
+}

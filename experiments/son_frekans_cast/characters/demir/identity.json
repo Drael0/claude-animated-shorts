@@ -1,0 +1,16 @@
+{
+  "schema_version": "2.0",
+  "character_id": "demir",
+  "display_name": "Demir",
+  "age": 54,
+  "role": "mentor_secret_keeper",
+  "occupation": "Eski radyo istasyonu teknisyeni",
+  "personality": [
+    "yorgun",
+    "deneyimli",
+    "supheci",
+    "koruyucu_otoriter"
+  ],
+  "series": "son_frekans",
+  "approved_base_ref": null
+}

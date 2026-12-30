@@ -1,0 +1,11 @@
+{
+  "character_id": "mira",
+  "source_assets": [
+    "identity.json",
+    "appearance.json",
+    "proportions.json",
+    "materials/palette.json",
+    "rig/rig_config.json"
+  ],
+  "external_ai_generation_used": false
+}

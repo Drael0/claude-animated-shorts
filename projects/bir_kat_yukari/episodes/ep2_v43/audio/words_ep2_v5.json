@@ -1,0 +1,1637 @@
+{
+  "segments": [
+    [
+      1,
+      0.08,
+      2.12,
+      "Sabah uyandığımda ilk yaptığım şey,",
+      "narrator"
+    ],
+    [
+      2,
+      2.38,
+      4.32,
+      "telefonumdaki fotoğrafı tekrar açmak oldu.",
+      "narrator"
+    ],
+    [
+      3,
+      4.86,
+      7.86,
+      "Gece gördüklerimin bir rüya olmadığından emin olmak istiyordum.",
+      "narrator"
+    ],
+    [
+      4,
+      8.66,
+      9.48,
+      "Fotoğrafı büyüttüm.",
+      "narrator"
+    ],
+    [
+      5,
+      10.06,
+      11.34,
+      "Kapıya, duvarlara,",
+      "narrator"
+    ],
+    [
+      6,
+      11.68,
+      14.3,
+      "hatta camdaki yansımaya kadar her detayı inceledim.",
+      "narrator"
+    ],
+    [
+      7,
+      15.04,
+      15.88,
+      "Sonra bir şey fark ettim.",
+      "narrator"
+    ],
+    [
+      8,
+      16.7,
+      18.3,
+      "Fotoğrafın camındaki yansımada",
+      "narrator"
+    ],
+    [
+      9,
+      18.54,
+      20.22,
+      "kapının önünde duran ben değildim.",
+      "narrator"
+    ],
+    [
+      10,
+      20.82,
+      21.72,
+      "İçeride birisi vardı.",
+      "narrator"
+    ],
+    [
+      11,
+      22.52,
+      24.86,
+      "Fotoğrafı çeken kişi dairenin içindeydi.",
+      "narrator"
+    ],
+    [
+      12,
+      25.64,
+      27.9,
+      "O gün apartman görevlisini bulup her şeyi anlattım.",
+      "narrator"
+    ],
+    [
+      13,
+      28.58,
+      29.54,
+      "Önce bana inanmadı.",
+      "narrator"
+    ],
+    [
+      14,
+      29.92,
+      32.76,
+      "Ama fotoğrafı gösterdiğimde yüzündeki ifade değişti.",
+      "narrator"
+    ],
+    [
+      15,
+      33.42,
+      34.74,
+      "Bir süre sessizce baktı,",
+      "narrator"
+    ],
+    [
+      16,
+      35.18,
+      37.78,
+      "sonra telefonu bana geri verip sadece şunu söyledi.",
+      "narrator"
+    ],
+    [
+      17,
+      38.48,
+      39.48,
+      "O kata bir daha çıkma.",
+      "caretaker"
+    ],
+    [
+      18,
+      40.12,
+      44.0,
+      "Nedenini sorduğumda yıllar önce aynı dairede yaşayan bir adamdan bahsetti.",
+      "narrator"
+    ],
+    [
+      19,
+      44.76,
+      47.5,
+      "O da geceleri asansörün yedinci kata çıktığını söylüyormuş.",
+      "narrator"
+    ],
+    [
+      20,
+      48.18,
+      49.5,
+      "Bir sabah ortadan kaybolmuş.",
+      "narrator"
+    ],
+    [
+      21,
+      50.22,
+      52.02,
+      "Eşyaları hala bodrumdaki depodaymış.",
+      "narrator"
+    ],
+    [
+      22,
+      53.0,
+      56.44,
+      "Akşam eve dönerken merdivenlerde eski bir fotoğraf çerçevesi buldum.",
+      "narrator"
+    ],
+    [
+      23,
+      57.1,
+      59.46,
+      "Apartmanın yıllar önce çekilmiş bir fotoğrafıydı.",
+      "narrator"
+    ],
+    [
+      24,
+      60.02,
+      62.24,
+      "İnsanların arasında duran bir adam dikkatimi çekti.",
+      "narrator"
+    ],
+    [
+      25,
+      62.96,
+      64.08,
+      "Yüzü bana çok benziyordu.",
+      "narrator"
+    ],
+    [
+      26,
+      64.82,
+      68.38,
+      "Fotoğrafı ters çevirdiğimde arkasında el yazısıyla bir cümle vardı.",
+      "narrator"
+    ],
+    [
+      27,
+      69.1,
+      71.98,
+      "Yedinci kata ilk kez çıkan kişi sen değilsin.",
+      "note"
+    ],
+    [
+      28,
+      72.74,
+      75.86,
+      "Tam o sırada telefonuma bilinmeyen bir numaradan fotoğraf geldi.",
+      "narrator"
+    ],
+    [
+      29,
+      76.46,
+      77.58,
+      "Apartmanın asansörüydü.",
+      "narrator"
+    ],
+    [
+      30,
+      78.18,
+      79.58,
+      "Ekranda yedi yazıyordu.",
+      "narrator"
+    ],
+    [
+      31,
+      80.24,
+      81.92,
+      "Kapının önündeyse ben duruyordum.",
+      "narrator"
+    ],
+    [
+      32,
+      82.6,
+      84.08,
+      "Ama fotoğrafın tarihi",
+      "narrator"
+    ],
+    [
+      33,
+      84.64,
+      85.14,
+      "yarındı.",
+      "narrator"
+    ]
+  ],
+  "words": [
+    {
+      "segment_id": 1,
+      "word": "Sabah",
+      "start": 0.08,
+      "end": 0.413,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 1,
+      "word": "uyandığımda",
+      "start": 0.413,
+      "end": 1.147,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 1,
+      "word": "ilk",
+      "start": 1.147,
+      "end": 1.347,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 1,
+      "word": "yaptığım",
+      "start": 1.347,
+      "end": 1.88,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 1,
+      "word": "şey,",
+      "start": 1.88,
+      "end": 2.12,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 2,
+      "word": "telefonumdaki",
+      "start": 2.38,
+      "end": 3.051,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 2,
+      "word": "fotoğrafı",
+      "start": 3.051,
+      "end": 3.515,
+      "speaker": "narrator",
+      "highlight": "cyan"
+    },
+    {
+      "segment_id": 2,
+      "word": "tekrar",
+      "start": 3.515,
+      "end": 3.825,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 2,
+      "word": "açmak",
+      "start": 3.825,
+      "end": 4.083,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 2,
+      "word": "oldu.",
+      "start": 4.083,
+      "end": 4.32,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 3,
+      "word": "Gece",
+      "start": 4.86,
+      "end": 5.076,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 3,
+      "word": "gördüklerimin",
+      "start": 5.076,
+      "end": 5.777,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 3,
+      "word": "bir",
+      "start": 5.777,
+      "end": 5.939,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 3,
+      "word": "rüya",
+      "start": 5.939,
+      "end": 6.155,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 3,
+      "word": "olmadığından",
+      "start": 6.155,
+      "end": 6.802,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 3,
+      "word": "emin",
+      "start": 6.802,
+      "end": 7.018,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 3,
+      "word": "olmak",
+      "start": 7.018,
+      "end": 7.288,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 3,
+      "word": "istiyordum.",
+      "start": 7.288,
+      "end": 7.86,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 4,
+      "word": "Fotoğrafı",
+      "start": 8.66,
+      "end": 9.079,
+      "speaker": "narrator",
+      "highlight": "cyan"
+    },
+    {
+      "segment_id": 4,
+      "word": "büyüttüm.",
+      "start": 9.079,
+      "end": 9.48,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 5,
+      "word": "Kapıya,",
+      "start": 10.06,
+      "end": 10.581,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 5,
+      "word": "duvarlara,",
+      "start": 10.581,
+      "end": 11.34,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 6,
+      "word": "hatta",
+      "start": 11.68,
+      "end": 11.974,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 6,
+      "word": "camdaki",
+      "start": 11.974,
+      "end": 12.385,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 6,
+      "word": "yansımaya",
+      "start": 12.385,
+      "end": 12.914,
+      "speaker": "narrator",
+      "highlight": "cyan"
+    },
+    {
+      "segment_id": 6,
+      "word": "kadar",
+      "start": 12.914,
+      "end": 13.207,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 6,
+      "word": "her",
+      "start": 13.207,
+      "end": 13.384,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 6,
+      "word": "detayı",
+      "start": 13.384,
+      "end": 13.736,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 6,
+      "word": "inceledim.",
+      "start": 13.736,
+      "end": 14.3,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 7,
+      "word": "Sonra",
+      "start": 15.04,
+      "end": 15.244,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 7,
+      "word": "bir",
+      "start": 15.244,
+      "end": 15.366,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 7,
+      "word": "şey",
+      "start": 15.366,
+      "end": 15.489,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 7,
+      "word": "fark",
+      "start": 15.489,
+      "end": 15.652,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 7,
+      "word": "ettim.",
+      "start": 15.652,
+      "end": 15.88,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 8,
+      "word": "Fotoğrafın",
+      "start": 16.7,
+      "end": 17.271,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 8,
+      "word": "camındaki",
+      "start": 17.271,
+      "end": 17.786,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 8,
+      "word": "yansımada",
+      "start": 17.786,
+      "end": 18.3,
+      "speaker": "narrator",
+      "highlight": "cyan"
+    },
+    {
+      "segment_id": 9,
+      "word": "kapının",
+      "start": 18.54,
+      "end": 18.937,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 9,
+      "word": "önünde",
+      "start": 18.937,
+      "end": 19.278,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 9,
+      "word": "duran",
+      "start": 19.278,
+      "end": 19.562,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 9,
+      "word": "ben",
+      "start": 19.562,
+      "end": 19.732,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 9,
+      "word": "değildim.",
+      "start": 19.732,
+      "end": 20.22,
+      "speaker": "narrator",
+      "highlight": "red"
+    },
+    {
+      "segment_id": 10,
+      "word": "İçeride",
+      "start": 20.82,
+      "end": 21.159,
+      "speaker": "narrator",
+      "highlight": "red"
+    },
+    {
+      "segment_id": 10,
+      "word": "birisi",
+      "start": 21.159,
+      "end": 21.449,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 10,
+      "word": "vardı.",
+      "start": 21.449,
+      "end": 21.72,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 11,
+      "word": "Fotoğrafı",
+      "start": 22.52,
+      "end": 23.112,
+      "speaker": "narrator",
+      "highlight": "cyan"
+    },
+    {
+      "segment_id": 11,
+      "word": "çeken",
+      "start": 23.112,
+      "end": 23.44,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 11,
+      "word": "kişi",
+      "start": 23.44,
+      "end": 23.703,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 11,
+      "word": "dairenin",
+      "start": 23.703,
+      "end": 24.229,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 11,
+      "word": "içindeydi.",
+      "start": 24.229,
+      "end": 24.86,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 12,
+      "word": "O",
+      "start": 25.64,
+      "end": 25.732,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 12,
+      "word": "gün",
+      "start": 25.732,
+      "end": 25.884,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 12,
+      "word": "apartman",
+      "start": 25.884,
+      "end": 26.292,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 12,
+      "word": "görevlisini",
+      "start": 26.292,
+      "end": 26.851,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 12,
+      "word": "bulup",
+      "start": 26.851,
+      "end": 27.106,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 12,
+      "word": "her",
+      "start": 27.106,
+      "end": 27.259,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 12,
+      "word": "şeyi",
+      "start": 27.259,
+      "end": 27.462,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 12,
+      "word": "anlattım.",
+      "start": 27.462,
+      "end": 27.9,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 13,
+      "word": "Önce",
+      "start": 28.58,
+      "end": 28.811,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 13,
+      "word": "bana",
+      "start": 28.811,
+      "end": 29.043,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 13,
+      "word": "inanmadı.",
+      "start": 29.043,
+      "end": 29.54,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 14,
+      "word": "Ama",
+      "start": 29.92,
+      "end": 30.103,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 14,
+      "word": "fotoğrafı",
+      "start": 30.103,
+      "end": 30.651,
+      "speaker": "narrator",
+      "highlight": "cyan"
+    },
+    {
+      "segment_id": 14,
+      "word": "gösterdiğimde",
+      "start": 30.651,
+      "end": 31.444,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 14,
+      "word": "yüzündeki",
+      "start": 31.444,
+      "end": 31.992,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 14,
+      "word": "ifade",
+      "start": 31.992,
+      "end": 32.297,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 14,
+      "word": "değişti.",
+      "start": 32.297,
+      "end": 32.76,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 15,
+      "word": "Bir",
+      "start": 33.42,
+      "end": 33.612,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 15,
+      "word": "süre",
+      "start": 33.612,
+      "end": 33.869,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 15,
+      "word": "sessizce",
+      "start": 33.869,
+      "end": 34.381,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 15,
+      "word": "baktı,",
+      "start": 34.381,
+      "end": 34.74,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 16,
+      "word": "sonra",
+      "start": 35.18,
+      "end": 35.478,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 16,
+      "word": "telefonu",
+      "start": 35.478,
+      "end": 35.955,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 16,
+      "word": "bana",
+      "start": 35.955,
+      "end": 36.194,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 16,
+      "word": "geri",
+      "start": 36.194,
+      "end": 36.432,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 16,
+      "word": "verip",
+      "start": 36.432,
+      "end": 36.73,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 16,
+      "word": "sadece",
+      "start": 36.73,
+      "end": 37.088,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 16,
+      "word": "şunu",
+      "start": 37.088,
+      "end": 37.327,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 16,
+      "word": "söyledi.",
+      "start": 37.327,
+      "end": 37.78,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 17,
+      "word": "O",
+      "start": 38.48,
+      "end": 38.578,
+      "speaker": "caretaker",
+      "highlight": null
+    },
+    {
+      "segment_id": 17,
+      "word": "kata",
+      "start": 38.578,
+      "end": 38.795,
+      "speaker": "caretaker",
+      "highlight": null
+    },
+    {
+      "segment_id": 17,
+      "word": "bir",
+      "start": 38.795,
+      "end": 38.958,
+      "speaker": "caretaker",
+      "highlight": null
+    },
+    {
+      "segment_id": 17,
+      "word": "daha",
+      "start": 38.958,
+      "end": 39.176,
+      "speaker": "caretaker",
+      "highlight": null
+    },
+    {
+      "segment_id": 17,
+      "word": "çıkma.",
+      "start": 39.176,
+      "end": 39.48,
+      "speaker": "caretaker",
+      "highlight": "red"
+    },
+    {
+      "segment_id": 18,
+      "word": "Nedenini",
+      "start": 40.12,
+      "end": 40.6,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 18,
+      "word": "sorduğumda",
+      "start": 40.6,
+      "end": 41.201,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 18,
+      "word": "yıllar",
+      "start": 41.201,
+      "end": 41.561,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 18,
+      "word": "önce",
+      "start": 41.561,
+      "end": 41.802,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 18,
+      "word": "aynı",
+      "start": 41.802,
+      "end": 42.042,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 18,
+      "word": "dairede",
+      "start": 42.042,
+      "end": 42.462,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 18,
+      "word": "yaşayan",
+      "start": 42.462,
+      "end": 42.883,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 18,
+      "word": "bir",
+      "start": 42.883,
+      "end": 43.063,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 18,
+      "word": "adamdan",
+      "start": 43.063,
+      "end": 43.483,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 18,
+      "word": "bahsetti.",
+      "start": 43.483,
+      "end": 44.0,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 19,
+      "word": "O",
+      "start": 44.76,
+      "end": 44.854,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 19,
+      "word": "da",
+      "start": 44.854,
+      "end": 44.959,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 19,
+      "word": "geceleri",
+      "start": 44.959,
+      "end": 45.377,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 19,
+      "word": "asansörün",
+      "start": 45.377,
+      "end": 45.848,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 19,
+      "word": "yedinci",
+      "start": 45.848,
+      "end": 46.214,
+      "speaker": "narrator",
+      "highlight": "red"
+    },
+    {
+      "segment_id": 19,
+      "word": "kata",
+      "start": 46.214,
+      "end": 46.423,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 19,
+      "word": "çıktığını",
+      "start": 46.423,
+      "end": 46.893,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 19,
+      "word": "söylüyormuş.",
+      "start": 46.893,
+      "end": 47.5,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 20,
+      "word": "Bir",
+      "start": 48.18,
+      "end": 48.341,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 20,
+      "word": "sabah",
+      "start": 48.341,
+      "end": 48.609,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 20,
+      "word": "ortadan",
+      "start": 48.609,
+      "end": 48.985,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 20,
+      "word": "kaybolmuş.",
+      "start": 48.985,
+      "end": 49.5,
+      "speaker": "narrator",
+      "highlight": "red"
+    },
+    {
+      "segment_id": 21,
+      "word": "Eşyaları",
+      "start": 50.22,
+      "end": 50.662,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 21,
+      "word": "hala",
+      "start": 50.662,
+      "end": 50.883,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 21,
+      "word": "bodrumdaki",
+      "start": 50.883,
+      "end": 51.435,
+      "speaker": "narrator",
+      "highlight": "red"
+    },
+    {
+      "segment_id": 21,
+      "word": "depodaymış.",
+      "start": 51.435,
+      "end": 52.02,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 22,
+      "word": "Akşam",
+      "start": 53.0,
+      "end": 53.289,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 22,
+      "word": "eve",
+      "start": 53.289,
+      "end": 53.462,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 22,
+      "word": "dönerken",
+      "start": 53.462,
+      "end": 53.923,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 22,
+      "word": "merdivenlerde",
+      "start": 53.923,
+      "end": 54.674,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 22,
+      "word": "eski",
+      "start": 54.674,
+      "end": 54.905,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 22,
+      "word": "bir",
+      "start": 54.905,
+      "end": 55.078,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 22,
+      "word": "fotoğraf",
+      "start": 55.078,
+      "end": 55.54,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 22,
+      "word": "çerçevesi",
+      "start": 55.54,
+      "end": 56.059,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 22,
+      "word": "buldum.",
+      "start": 56.059,
+      "end": 56.44,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 23,
+      "word": "Apartmanın",
+      "start": 57.1,
+      "end": 57.641,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 23,
+      "word": "yıllar",
+      "start": 57.641,
+      "end": 57.966,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 23,
+      "word": "önce",
+      "start": 57.966,
+      "end": 58.183,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 23,
+      "word": "çekilmiş",
+      "start": 58.183,
+      "end": 58.616,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 23,
+      "word": "bir",
+      "start": 58.616,
+      "end": 58.778,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 23,
+      "word": "fotoğrafıydı.",
+      "start": 58.778,
+      "end": 59.46,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 24,
+      "word": "İnsanların",
+      "start": 60.02,
+      "end": 60.518,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 24,
+      "word": "arasında",
+      "start": 60.518,
+      "end": 60.916,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 24,
+      "word": "duran",
+      "start": 60.916,
+      "end": 61.165,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 24,
+      "word": "bir",
+      "start": 61.165,
+      "end": 61.314,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 24,
+      "word": "adam",
+      "start": 61.314,
+      "end": 61.513,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 24,
+      "word": "dikkatimi",
+      "start": 61.513,
+      "end": 61.961,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 24,
+      "word": "çekti.",
+      "start": 61.961,
+      "end": 62.24,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 25,
+      "word": "Yüzü",
+      "start": 62.96,
+      "end": 63.167,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 25,
+      "word": "bana",
+      "start": 63.167,
+      "end": 63.375,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 25,
+      "word": "çok",
+      "start": 63.375,
+      "end": 63.53,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 25,
+      "word": "benziyordu.",
+      "start": 63.53,
+      "end": 64.08,
+      "speaker": "narrator",
+      "highlight": "cyan"
+    },
+    {
+      "segment_id": 26,
+      "word": "Fotoğrafı",
+      "start": 64.82,
+      "end": 65.367,
+      "speaker": "narrator",
+      "highlight": "cyan"
+    },
+    {
+      "segment_id": 26,
+      "word": "ters",
+      "start": 65.367,
+      "end": 65.61,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 26,
+      "word": "çevirdiğimde",
+      "start": 65.61,
+      "end": 66.339,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 26,
+      "word": "arkasında",
+      "start": 66.339,
+      "end": 66.886,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 26,
+      "word": "el",
+      "start": 66.886,
+      "end": 67.007,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 26,
+      "word": "yazısıyla",
+      "start": 67.007,
+      "end": 67.554,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 26,
+      "word": "bir",
+      "start": 67.554,
+      "end": 67.736,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 26,
+      "word": "cümle",
+      "start": 67.736,
+      "end": 68.04,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 26,
+      "word": "vardı.",
+      "start": 68.04,
+      "end": 68.38,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 27,
+      "word": "Yedinci",
+      "start": 69.1,
+      "end": 69.636,
+      "speaker": "note",
+      "highlight": "red"
+    },
+    {
+      "segment_id": 27,
+      "word": "kata",
+      "start": 69.636,
+      "end": 69.943,
+      "speaker": "note",
+      "highlight": null
+    },
+    {
+      "segment_id": 27,
+      "word": "ilk",
+      "start": 69.943,
+      "end": 70.172,
+      "speaker": "note",
+      "highlight": null
+    },
+    {
+      "segment_id": 27,
+      "word": "kez",
+      "start": 70.172,
+      "end": 70.402,
+      "speaker": "note",
+      "highlight": null
+    },
+    {
+      "segment_id": 27,
+      "word": "çıkan",
+      "start": 70.402,
+      "end": 70.785,
+      "speaker": "note",
+      "highlight": null
+    },
+    {
+      "segment_id": 27,
+      "word": "kişi",
+      "start": 70.785,
+      "end": 71.091,
+      "speaker": "note",
+      "highlight": null
+    },
+    {
+      "segment_id": 27,
+      "word": "sen",
+      "start": 71.091,
+      "end": 71.321,
+      "speaker": "note",
+      "highlight": null
+    },
+    {
+      "segment_id": 27,
+      "word": "değilsin.",
+      "start": 71.321,
+      "end": 71.98,
+      "speaker": "note",
+      "highlight": "red"
+    },
+    {
+      "segment_id": 28,
+      "word": "Tam",
+      "start": 72.74,
+      "end": 72.906,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 28,
+      "word": "o",
+      "start": 72.906,
+      "end": 73.006,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 28,
+      "word": "sırada",
+      "start": 73.006,
+      "end": 73.337,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 28,
+      "word": "telefonuma",
+      "start": 73.337,
+      "end": 73.891,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 28,
+      "word": "bilinmeyen",
+      "start": 73.891,
+      "end": 74.444,
+      "speaker": "narrator",
+      "highlight": "cyan"
+    },
+    {
+      "segment_id": 28,
+      "word": "bir",
+      "start": 74.444,
+      "end": 74.61,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 28,
+      "word": "numaradan",
+      "start": 74.61,
+      "end": 75.108,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 28,
+      "word": "fotoğraf",
+      "start": 75.108,
+      "end": 75.55,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 28,
+      "word": "geldi.",
+      "start": 75.55,
+      "end": 75.86,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 29,
+      "word": "Apartmanın",
+      "start": 76.46,
+      "end": 76.979,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 29,
+      "word": "asansörüydü.",
+      "start": 76.979,
+      "end": 77.58,
+      "speaker": "narrator",
+      "highlight": "cyan"
+    },
+    {
+      "segment_id": 30,
+      "word": "Ekranda",
+      "start": 78.18,
+      "end": 78.656,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 30,
+      "word": "yedi",
+      "start": 78.656,
+      "end": 78.928,
+      "speaker": "narrator",
+      "highlight": "red"
+    },
+    {
+      "segment_id": 30,
+      "word": "yazıyordu.",
+      "start": 78.928,
+      "end": 79.58,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 31,
+      "word": "Kapının",
+      "start": 80.24,
+      "end": 80.637,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 31,
+      "word": "önündeyse",
+      "start": 80.637,
+      "end": 81.148,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 31,
+      "word": "ben",
+      "start": 81.148,
+      "end": 81.318,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 31,
+      "word": "duruyordum.",
+      "start": 81.318,
+      "end": 81.92,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 32,
+      "word": "Ama",
+      "start": 82.6,
+      "end": 82.834,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 32,
+      "word": "fotoğrafın",
+      "start": 82.834,
+      "end": 83.613,
+      "speaker": "narrator",
+      "highlight": null
+    },
+    {
+      "segment_id": 32,
+      "word": "tarihi",
+      "start": 83.613,
+      "end": 84.08,
+      "speaker": "narrator",
+      "highlight": "cyan"
+    },
+    {
+      "segment_id": 33,
+      "word": "yarındı.",
+      "start": 84.64,
+      "end": 85.14,
+      "speaker": "narrator",
+      "highlight": "red"
+    }
+  ]
+}

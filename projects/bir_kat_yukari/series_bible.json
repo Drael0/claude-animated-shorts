@@ -1,0 +1,165 @@
+{
+  "series_id": "bir_kat_yukari",
+  "title": "Bir Kat Yukarı",
+  "narrator_voice_id": "elevenlabs_liam_tr_v4",
+  "caption_locale": "tr-TR",
+  "ink_style": "warm_brush_v6",
+  "characters": {
+    "mert": {
+      "character_id": "mert",
+      "display_name": "Mert",
+      "palette": {
+        "skin": "#F0DAC0",
+        "hair": "#4A3224",
+        "jacket": "#2D6B75",
+        "sleep_top": "#6F7F90",
+        "pants": "#2C303D"
+      },
+      "hair_style": "swept",
+      "mustache": false,
+      "default_outfit": "jacket",
+      "neck_mode": "none",
+      "proportions_version": "v5"
+    },
+    "caretaker": {
+      "character_id": "caretaker",
+      "display_name": "Apartman Görevlisi",
+      "palette": {
+        "skin": "#E0C3A4",
+        "hair": "#6E6A66",
+        "vest": "#5A554A",
+        "shirt": "#B9B2A2",
+        "pants": "#303136"
+      },
+      "hair_style": "parted",
+      "mustache": true,
+      "default_outfit": "vest",
+      "neck_mode": "none",
+      "proportions_version": "v5"
+    }
+  },
+  "locations": {
+    "corridor_7": {
+      "location_id": "corridor_7",
+      "display_name": "7. Kat Koridoru",
+      "door_numbers": [
+        "6A",
+        "6B"
+      ],
+      "lighting_palette": {
+        "wall_mid": "#856E4C",
+        "sconce_glow_color": "#D9B45B",
+        "key_light_color": "#6ACAE0"
+      },
+      "blueprint": {},
+      "key_props": [
+        "elevator_7",
+        "door_6b_plaque",
+        "runner_carpet"
+      ]
+    },
+    "apt_6b": {
+      "location_id": "apt_6b",
+      "display_name": "Daire 6B",
+      "door_numbers": [
+        "6B"
+      ],
+      "lighting_palette": {
+        "ambient_mid": "#2E4656",
+        "key_light_color": "#6ACAE0"
+      },
+      "blueprint": {},
+      "key_props": [
+        "armchair",
+        "tv",
+        "front_door_6b"
+      ]
+    },
+    "bedroom_morning": {
+      "location_id": "bedroom_morning",
+      "display_name": "Mert Yatak Odası",
+      "door_numbers": [],
+      "lighting_palette": {
+        "ambient_mid": "#556272",
+        "key_light_color": "#F0D79A"
+      },
+      "blueprint": {},
+      "key_props": [
+        "wooden_headboard",
+        "nightstand_lamp",
+        "morning_window"
+      ]
+    }
+  },
+  "shared_assets": {
+    "photo_6b_ep1_end": {
+      "asset_id": "photo_6b_ep1_end",
+      "kind": "phone_photo",
+      "source_episode": 1,
+      "rel_path": "shared_assets/photo_6b_ep1_end.png",
+      "sha256": "92e589bc7332b396c8658196cfdea8dd0de9c1f12f32e59bbdb60d1f9adc5c2e",
+      "recipe_hash": null,
+      "description": "Bölüm 1 finalinde telefondaki daire 6B fotoğrafı (sonraki bölümlerde birebir yeniden kullanılmak üzere kilitli)",
+      "metadata": {}
+    },
+    "photo_6b_ep1_hybrid_25d": {
+      "asset_id": "photo_6b_ep1_hybrid_25d",
+      "kind": "phone_photo",
+      "source_episode": 1,
+      "rel_path": "shared_assets/photo_6b_ep1_hybrid_25d.png",
+      "sha256": "8f0e7dac695ff420dc2d0d4dee12ebc3db1ff893140bd14c28ac526da11cffdc",
+      "recipe_hash": null,
+      "description": "Native Hybrid 2.5D (V5 Mert inside real 3D 6B corridor) phone photo locked for Ep1 finale & Ep2+",
+      "metadata": {}
+    }
+  },
+  "episodes": [
+    {
+      "episode": 1,
+      "title": "Bölüm 1",
+      "end_location": "bedroom_morning",
+      "end_time_label": "08:42",
+      "door_states": {
+        "6B": "closed"
+      },
+      "held_props": {
+        "mert": [
+          "phone"
+        ]
+      },
+      "active_clues": [
+        "elevator_goes_to_7",
+        "double_inside_6b",
+        "photo_taken_from_inside"
+      ],
+      "registered_assets": [
+        "photo_6b_ep1_end"
+      ],
+      "cliffhanger": "Fotoğraf daire 6B kapısının içinden çekilmişti."
+    },
+    {
+      "episode": 2,
+      "title": "Bölüm 2",
+      "end_location": "stairwell",
+      "end_time_label": "25 Ara • 21:14",
+      "door_states": {
+        "6B": "closed"
+      },
+      "held_props": {
+        "mert": [
+          "phone",
+          "vintage_frame_1998"
+        ]
+      },
+      "active_clues": [
+        "reflection_figure_inside_glass",
+        "caretaker_warning",
+        "former_tenant_disappeared",
+        "vintage_note_1998",
+        "tomorrow_photo_26_ara"
+      ],
+      "registered_assets": [],
+      "cliffhanger": "Bilinmeyen numaradan gelen asansör fotoğrafının tarihi yarındı (26 Ara • 02:13)."
+    }
+  ]
+}

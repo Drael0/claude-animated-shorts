@@ -1,0 +1,21 @@
+{
+  "palette": {
+    "skin": "#D7BDA5",
+    "skin_shadow": "#9C8474",
+    "hair": "#1C1819",
+    "hair_highlight": "rgba(140,170,196,0.16)",
+    "brow": "#161314",
+    "outer": "#3D504B",
+    "outer_shadow": "#243030",
+    "inner": "#22262E",
+    "pants": "#181C22",
+    "shoes": "#111216",
+    "ink": "#111117",
+    "rim_warm": "#F4BE6A",
+    "rim_cool": "#86E2CD"
+  },
+  "line_weight_base": 3.2,
+  "hatching_opacity": 0.16,
+  "rim_warm_alpha": 0.62,
+  "rim_cool_alpha": 0.44
+}

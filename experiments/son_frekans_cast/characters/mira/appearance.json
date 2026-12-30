@@ -1,0 +1,23 @@
+{
+  "hair_style": "wavy_chestnut_bob",
+  "facial_hair": "none",
+  "age_lines": "minimal",
+  "outfit_style": "knit_cardigan_open",
+  "chest_pocket": false,
+  "buttons_front": 0,
+  "palette": {
+    "skin": "#DFC7B4",
+    "skin_shadow": "#A88D7D",
+    "hair": "#36231F",
+    "hair_highlight": "rgba(218,176,144,0.18)",
+    "brow": "#2B1B18",
+    "outer": "#6E4347",
+    "outer_shadow": "#492A2D",
+    "inner": "#CFC7B8",
+    "pants": "#22262E",
+    "shoes": "#1A181B",
+    "ink": "#131117",
+    "rim_warm": "#F4BE6A",
+    "rim_cool": "#86E2CD"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "hair_style": "salt_pepper_swept_back",
+  "facial_hair": "trimmed_salt_pepper_beard",
+  "age_lines": "mature_forehead_and_under_eye",
+  "outfit_style": "chore_vest_over_flannel",
+  "chest_pocket": true,
+  "buttons_front": 0,
+  "palette": {
+    "skin": "#CCAFA0",
+    "skin_shadow": "#907668",
+    "hair": "#55565B",
+    "hair_highlight": "rgba(210,214,220,0.28)",
+    "brow": "#3B3C40",
+    "outer": "#38404A",
+    "outer_shadow": "#22272F",
+    "inner": "#6D6252",
+    "pants": "#202226",
+    "shoes": "#141416",
+    "ink": "#111116",
+    "rim_warm": "#F4BE6A",
+    "rim_cool": "#86E2CD"
+  }
+}

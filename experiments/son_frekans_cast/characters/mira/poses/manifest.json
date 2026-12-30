@@ -1,0 +1,12 @@
+{
+  "supported_poses": [
+    "standing",
+    "seated",
+    "walking",
+    "talking",
+    "listening",
+    "reaching",
+    "startled"
+  ],
+  "default": "standing"
+}

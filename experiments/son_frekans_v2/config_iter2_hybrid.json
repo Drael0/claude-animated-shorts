@@ -1,0 +1,105 @@
+{
+  "experiment_id": "son_frekans_iter2_hybrid",
+  "style_id": "son_frekans_signature_v2",
+  "label": "Iteration 2 — Original Hybrid Synthesis (B + C + A)",
+  "synthesis_weights": {
+    "scavengers_reign_clarity_and_detail": 0.42,
+    "angels_egg_painterly_atmosphere_and_composition": 0.33,
+    "interface_controlled_lighting_and_contrast": 0.25
+  },
+  "render": {
+    "width": 1080,
+    "height": 1920,
+    "aspect": "9:16",
+    "fps": 30,
+    "frame_index": 0,
+    "output_png": "son_frekans_iter2_hybrid.png",
+    "no_text_overlay": true
+  },
+  "camera": {
+    "fov": 52,
+    "position": [0.10, 1.40, 2.86],
+    "look_at": [0.12, 1.12, -0.45],
+    "near": 0.1,
+    "far": 80,
+    "focus_distance": 3.35,
+    "blur": 1.35
+  },
+  "character_ref": "./aras_character_sheet_v2.json",
+  "character_transform": {
+    "position": [-0.28, 0.0, -0.74],
+    "rotation_y": 0.0,
+    "scale": 1.0,
+    "pose_id": "desk_listen_three_quarter_right_fg_hand"
+  },
+  "look_engine": {
+    "bg": "#0F1620",
+    "fog": "#192533",
+    "fogDensity": 0.024,
+    "exposure": 1.05,
+    "bloom": [0.22, 0.46, 0.88],
+    "lineWidth": 1.85,
+    "seed": 73
+  },
+  "palette": {
+    "wall": "#2B343E",
+    "wall_panel": "#232B34",
+    "wall_side": "#1E262E",
+    "ceiling": "#171D25",
+    "floor": "#211E1D",
+    "desk_top": "#574030",
+    "desk_bevel": "#6E523D",
+    "desk_front": "#2D2624",
+    "desk_drawer": "#362D2A",
+    "brass": "#C9A66B",
+    "window_sky_top": "#0C1826",
+    "window_sky_mid": "#1D3145",
+    "window_sky_bot": "#30495C",
+    "city_far": "#172736",
+    "city_mid": "#111E2A",
+    "city_near": "#0B131C",
+    "city_lit_window": "#D9B878",
+    "city_cool_window": "#8CBCD4",
+    "rain_color": "rgba(190,220,238,0.34)",
+    "radio_body": "#3F4640",
+    "radio_trim": "#6B5D4A",
+    "radio_grille": "#1F2320",
+    "radio_dial_bg": "#112221",
+    "radio_dial_glow": "#86E2CD",
+    "radio_amber_led": "#F0A854",
+    "lamp_metal": "#2B3332",
+    "lamp_inner_warm": "#E8B86A",
+    "lamp_bulb": "#FFF0C2",
+    "lamp_cone": "rgba(245,194,108,0.22)",
+    "skin": "#D7BDA5",
+    "skin_shadow": "#9C8474",
+    "hair": "#1C1819",
+    "jacket": "#3D504B",
+    "jacket_shadow": "#243030",
+    "inner_tee": "#22262E",
+    "pants": "#181C22",
+    "ink": "#111117",
+    "rim_warm": "#F4BE6A",
+    "rim_cool": "#86E2CD"
+  },
+  "lights": {
+    "hemi": { "sky": "#6D8FA8", "ground": "#2F2620", "intensity": 0.78 },
+    "lamp_key": { "color": "#F5BC68", "intensity": 3.8, "distance": 6.5, "position": [-0.74, 1.38, -0.26] },
+    "radio_glow": { "color": "#7FE0CA", "intensity": 1.55, "distance": 3.8, "position": [0.46, 1.04, 0.08] },
+    "window_rim": { "color": "#7FA4C2", "intensity": 1.35, "distance": 8.5, "position": [0.15, 2.15, -2.05] },
+    "desk_front_bounce": { "color": "#64584C", "intensity": 1.15, "distance": 4.2, "position": [0.05, 0.52, 1.15] }
+  },
+  "art_direction": {
+    "painterly_wash": 0.28,
+    "hatch_opacity": 0.14,
+    "grain_opacity": 0.036,
+    "vignette_strength": 0.34,
+    "dust_mote_count": 20
+  },
+  "assets_used": [
+    "engine/look25d/runtime3d/look.js",
+    "experiments/son_frekans_v2/aras_character_sheet_v2.json",
+    "experiments/son_frekans_v2/aras_rig_v2.js",
+    "experiments/son_frekans_v2/son_frekans_scene_v2.js"
+  ]
+}

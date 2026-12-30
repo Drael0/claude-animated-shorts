@@ -1,0 +1,14 @@
+{
+  "supported_expressions": [
+    "neutral",
+    "happy",
+    "sad",
+    "surprised",
+    "scared",
+    "suspicious",
+    "angry",
+    "uneasy",
+    "thoughtful"
+  ],
+  "default": "neutral"
+}

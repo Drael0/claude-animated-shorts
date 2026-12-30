@@ -70,9 +70,10 @@ User rules that apply:
    - Lock the picture's time constants before the sound is made. Any later timing change means re-running the sound.
 9. **Look checks.** Run `node scripts/bridge-stills.mjs out/<name>/x_ 100,400 0.5`.
    - Set `BRIDGE_ENTRY=src/sandboxes/<n>/index.tsx` to render a sandbox copy.
-   - Make side-by-sides against reference frames with `python3 scripts/sbs_sheet.py out.jpg --ours ... --ref ...`.
-   - Send them to a fresh verifier subagent (`invoke_subagent`): 1-3 images, a ≤200-word verdict.
+   - Make side-by-sides against reference frames with `python3 scripts/sbs_sheet.py out.jpg --ours ... --ref ...` (on Windows use `python` or `py -3`).
+   - Send exact file paths of 1-3 images to a fresh verifier subagent (`invoke_subagent`) for a ≤200-word verdict.
 10. **Final render.**
+    - Set `TEMP`, `TMP`, and `TMPDIR` (not only `REMOTION_TMP`) so `npx remotion render` writes bundles to a big drive.
     - `npx remotion render src/index.ts <Comp> out/<name>/video.mp4 --codec h264 --crf 16 --scale 1.3333`
     - Mux with `-map 0:v:0 -map 1:a:0` (Remotion writes a silent audio track).
     - QA: `python3 scripts/short_qa.py final.mp4 out/<name>/qa shots.json` checks every frame for black, white, frozen and pop frames, plus loudness and sheets.
@@ -136,7 +137,7 @@ lighting 5-6, ink 6, textures 5-6, characters 7, depth 6-7, composition 6-7 (fro
    - char: toon.ts, cast.ts, cardshade.ts (character drawing, posing, card lighting, fx cards)
    - post: ink.ts, Bridge.tsx, lensblur.ts (outline pass, composer, lens blur, bloom)
    Agents only edit their own files in their own sandbox and render stills with `BRIDGE_ENTRY=src/sandboxes/<n>/index.tsx node scripts/bridge-stills.mjs out/<name>/<n>/x_ <frames> 0.5`.
-3. **Merge** with `python3 scripts/bridge_merge.py [cam,world,mat,char,post]` (backs main up to `backup/bridge_<time>/`, copies owned files only; set `REMOTION_PROJECT` if not run from the project root). Then `npx tsc --noEmit` (filter to the project folder), then **re-sync every sandbox from main** (`cp -f src/videos/<name>/* src/videos/<name>_<n>/`) before the next round.
+3. **Merge** with `python3 scripts/bridge_merge.py [cam,world,mat,char,post]` (on Windows use `python` or `py -3`; backs main up to `backup/bridge_<time>/`, copies owned files only; set `REMOTION_PROJECT` if not run from the project root). Then `npx tsc --noEmit` (filter to the project folder), then **re-sync every sandbox from main** (bash: `cp -f src/videos/<name>/* src/videos/<name>_<n>/`; PowerShell: `Copy-Item -Force src/videos/<name>/* src/videos/<name>_<n>/`) before the next round.
 4. **Verify** with a fresh verifier subagent (`invoke_subagent`): side-by-side sheets (`python3 scripts/sbs_sheet.py out.jpg --ours a b --ref r1 r2`), score each area out of 10 (colour day / golden, lighting, ink, textures, characters, depth, composition) plus a numbered fix list with frame numbers. Map each fix to the file owner and resume that owner's subagent with `send_message` (keeps its context). Bridge scores: round 1 5/3/4/5/4/7/4/6 → round 2 5/4/5/6/4/7/6/6 → round 3 see notes.
 5. Contracts between owners live in exported constants (e.g. `NOINK` layer from ink.ts, `dofAt`/`FOREGROUND` from story.ts, `LIGHTS`/`LOOK` from lights.ts). Changing a contract means telling every owner that reads it.
 
@@ -145,7 +146,10 @@ lighting 5-6, ink 6, textures 5-6, characters 7, depth 6-7, composition 6-7 (fro
 - Cameras end up inside houses: the sight-line culler in build.ts/world.ts removes anything blocking any camera ray.
 - Ink in the same merged effect pass as DOF gets overwritten. Ink must be its own pass before the blur.
 - Pixel-sized post parameters must scale with resolution: stills are at 0.5, the final at 1.333. R3F clamps dpr to ≥ 1, so `--scale 0.5` stills still render a 1080x1920 buffer.
-- **Disk:** every Remotion bundle copies `public/` (~1.3 GB) into the temp folder (`remotion-webpack-bundle-*`) and never deletes it. Always render with `export REMOTION_TMP=/path/on/big-drive/remotion-tmp` (`bridge-stills.mjs` sets `TEMP`, `TMP`, and `TMPDIR` from it). When a project is finished and nothing is rendering, clean up old `remotion-webpack-bundle-*` and `puppeteer_dev_chrome_profile-*` folders there.
+- **Disk:** every Remotion bundle copies `public/` (~1.3 GB) into the temp folder (`remotion-webpack-bundle-*`) and never deletes it. `bridge-stills.mjs` reads `REMOTION_TMP`, while `npx remotion render` reads the OS temp vars directly, so set all of them:
+  - Bash: `export REMOTION_TMP=/path/on/big-drive/remotion-tmp TEMP="$REMOTION_TMP" TMP="$REMOTION_TMP" TMPDIR="$REMOTION_TMP"`
+  - PowerShell: `$env:REMOTION_TMP="D:\remotion-tmp"; $env:TEMP=$env:REMOTION_TMP; $env:TMP=$env:REMOTION_TMP`
+  When a project is finished and nothing is rendering, clean up old `remotion-webpack-bundle-*` and `puppeteer_dev_chrome_profile-*` folders there.
 - **Browser on headless Linux:** set `CHROME_PATH` if auto-detection doesn't find Chrome/Chromium, and set `REMOTION_GL=swiftshader` (or `swangle`) if WebGL ANGLE fails without a GPU.
 - Remotion writes a silent audio track: mux with `-map 0:v:0 -map 1:a:0`.
 - Keep subagent reports concise (≤150 words) and save them to `out/<name>/<n>/REPORT.md`.

@@ -1,0 +1,16 @@
+{
+  "schema_version": "2.0",
+  "character_id": "aras",
+  "display_name": "Aras",
+  "age": 23,
+  "role": "protagonist",
+  "occupation": "Eski elektronik cihaz tamircisi",
+  "personality": [
+    "icine_kapanik",
+    "dikkatli",
+    "hafiza_bosluklari_yasayan",
+    "sorgulayici"
+  ],
+  "series": "son_frekans",
+  "approved_base_ref": "../../son_frekans_v2/aras_character_sheet_v2.json"
+}

@@ -1,0 +1,18 @@
+{
+  "height_meters": 1.68,
+  "shoulder_half_w": 66,
+  "torso_top_y": 532,
+  "torso_bot_y": 262,
+  "head_w": 60,
+  "head_h": 76,
+  "upper_arm_len": 96,
+  "forearm_len": 60,
+  "leg_len": 258,
+  "build": "slender_composed",
+  "posture_lean_deg": 0.0,
+  "jaw_style": "soft_oval_diamond",
+  "canvas_w": 680,
+  "canvas_h": 980,
+  "anchor_x": 340,
+  "anchor_y": 930
+}

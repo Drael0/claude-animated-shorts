@@ -1,0 +1,42 @@
+{
+  "rig_module": "../../shared/son_frekans_cast_rig.js",
+  "angles": [
+    "front",
+    "three_quarter",
+    "side",
+    "back"
+  ],
+  "expressions": [
+    "neutral",
+    "happy",
+    "sad",
+    "surprised",
+    "scared",
+    "suspicious",
+    "angry",
+    "uneasy",
+    "thoughtful"
+  ],
+  "poses": [
+    "standing",
+    "seated",
+    "walking",
+    "talking",
+    "listening",
+    "reaching",
+    "startled"
+  ],
+  "animation_channels": [
+    "gazeX",
+    "gazeY",
+    "blink",
+    "mouthOpen",
+    "headTiltDeg",
+    "breath",
+    "walkPhase"
+  ],
+  "arm_symmetry_locked": true,
+  "upper_arm_len": 104,
+  "forearm_len": 64,
+  "path2d_clip_safe": true
+}

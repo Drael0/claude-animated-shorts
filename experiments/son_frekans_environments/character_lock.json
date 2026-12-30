@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "status": "LOCKED",
+  "series": "son_frekans",
+  "note": "Approved Aras, Mira, Demir assets. Read-only reference during Environment Design phase.",
+  "rig_module": {
+    "path": "../son_frekans_cast/shared/son_frekans_cast_rig.js",
+    "sha256_16": "4bacf0924f16f0de"
+  },
+  "characters": {
+    "aras": {
+      "identity": {
+        "path": "../son_frekans_cast/characters/aras/identity.json",
+        "sha256_16": "7666f370e5fbda8a"
+      },
+      "appearance": {
+        "path": "../son_frekans_cast/characters/aras/appearance.json",
+        "sha256_16": "6bd010d60670dfdd"
+      },
+      "proportions": {
+        "path": "../son_frekans_cast/characters/aras/proportions.json",
+        "sha256_16": "fc1ecbd3c2d676e7"
+      },
+      "palette": {
+        "path": "../son_frekans_cast/characters/aras/materials/palette.json",
+        "sha256_16": "85bdfd796115982f"
+      },
+      "rig_config": {
+        "path": "../son_frekans_cast/characters/aras/rig/rig_config.json",
+        "sha256_16": "386dcfc69ccbdcd2"
+      }
+    },
+    "mira": {
+      "identity": {
+        "path": "../son_frekans_cast/characters/mira/identity.json",
+        "sha256_16": "e8061cbfad1da817"
+      },
+      "appearance": {
+        "path": "../son_frekans_cast/characters/mira/appearance.json",
+        "sha256_16": "508fe94364c78aa9"
+      },
+      "proportions": {
+        "path": "../son_frekans_cast/characters/mira/proportions.json",
+        "sha256_16": "54f2dcd0f0d49049"
+      },
+      "palette": {
+        "path": "../son_frekans_cast/characters/mira/materials/palette.json",
+        "sha256_16": "2304185fec484d44"
+      },
+      "rig_config": {
+        "path": "../son_frekans_cast/characters/mira/rig/rig_config.json",
+        "sha256_16": "2305827af04c385f"
+      }
+    },
+    "demir": {
+      "identity": {
+        "path": "../son_frekans_cast/characters/demir/identity.json",
+        "sha256_16": "2ab7ecf20e8c3d52"
+      },
+      "appearance": {
+        "path": "../son_frekans_cast/characters/demir/appearance.json",
+        "sha256_16": "02a1a0ce43bf5064"
+      },
+      "proportions": {
+        "path": "../son_frekans_cast/characters/demir/proportions.json",
+        "sha256_16": "0254c00f7dc50719"
+      },
+      "palette": {
+        "path": "../son_frekans_cast/characters/demir/materials/palette.json",
+        "sha256_16": "8918aec6f3be29ec"
+      },
+      "rig_config": {
+        "path": "../son_frekans_cast/characters/demir/rig/rig_config.json",
+        "sha256_16": "6641a393c7702fd3"
+      }
+    }
+  }
+}

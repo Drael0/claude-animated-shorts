@@ -1,0 +1,92 @@
+{
+  "experiment_id": "son_frekans_A_interface",
+  "style_id": "interface",
+  "label": "A — Minimalist Light-Driven (ref: Interface)",
+  "render": {
+    "width": 1080,
+    "height": 1920,
+    "aspect": "9:16",
+    "fps": 30,
+    "frame_index": 0,
+    "output_png": "son_frekans_A_interface.png",
+    "no_text_overlay": true
+  },
+  "camera": {
+    "fov": 52,
+    "position": [0.06, 1.46, 2.75],
+    "look_at": [0.10, 1.18, -0.58],
+    "near": 0.1,
+    "far": 80,
+    "focus_distance": 3.45,
+    "blur": 1.2
+  },
+  "character_ref": "./aras_character_sheet.json",
+  "character_transform": {
+    "position": [-0.22, 0.0, -0.78],
+    "rotation_y": 0.0,
+    "scale": 1.0,
+    "pose_id": "desk_listen_three_quarter_right"
+  },
+  "look_engine": {
+    "bg": "#080B12",
+    "fog": "#0B0F18",
+    "fogDensity": 0.032,
+    "exposure": 1.04,
+    "bloom": [0.16, 0.45, 0.92],
+    "lineWidth": 1.5,
+    "seed": 42
+  },
+  "palette": {
+    "wall": "#19202D",
+    "wall_side": "#111620",
+    "ceiling": "#0B0F16",
+    "floor": "#0F131B",
+    "desk_top": "#2D2A29",
+    "desk_front": "#1C1A1B",
+    "window_sky_top": "#070B14",
+    "window_sky_bot": "#182438",
+    "city_far": "#0B111C",
+    "city_near": "#070A11",
+    "city_lit_window": "#9CC0DE",
+    "rain_color": "rgba(170,205,235,0.22)",
+    "radio_body": "#242A32",
+    "radio_grille": "#15191F",
+    "radio_dial_bg": "#0E1D1E",
+    "radio_dial_glow": "#8FE3D2",
+    "lamp_metal": "#1F242B",
+    "lamp_bulb": "#FFE2A6",
+    "lamp_cone": "rgba(242,180,82,0.22)",
+    "skin": "#D6BFA8",
+    "hair": "#161418",
+    "jacket": "#2D3B44",
+    "inner_tee": "#1A1E26",
+    "pants": "#12151B",
+    "ink": "#0A0C12",
+    "rim_warm": "#F0B04D",
+    "rim_cool": "#8FE3D2"
+  },
+  "lights": {
+    "hemi": { "sky": "#344662", "ground": "#0C0F14", "intensity": 0.48 },
+    "lamp_key": { "color": "#F2B254", "intensity": 4.2, "distance": 5.5, "position": [-0.72, 1.36, -0.32] },
+    "radio_glow": { "color": "#7FE0CE", "intensity": 1.35, "distance": 3.0, "position": [0.56, 1.02, -0.10] },
+    "window_rim": { "color": "#4F759E", "intensity": 0.95, "distance": 7.0, "position": [0.25, 2.05, -2.1] }
+  },
+  "art_direction": {
+    "detail_level": "minimal",
+    "painterly_wash": 0.08,
+    "grain_opacity": 0.025,
+    "vignette_strength": 0.48,
+    "hatch_opacity": 0.0,
+    "dust_mote_count": 6,
+    "show_clutter_props": false,
+    "show_wall_panels": false,
+    "show_cables": false,
+    "show_foreground_frame": false
+  },
+  "assets_used": [
+    "engine/look25d/runtime3d/look.js",
+    "experiments/son_frekans/aras_rig.js",
+    "experiments/son_frekans/son_frekans_scene.js",
+    "experiments/son_frekans/aras_character_sheet.json"
+  ]
+}

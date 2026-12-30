@@ -1,0 +1,18 @@
+{
+  "height_meters": 1.82,
+  "shoulder_half_w": 92,
+  "torso_top_y": 566,
+  "torso_bot_y": 272,
+  "head_w": 70,
+  "head_h": 84,
+  "upper_arm_len": 110,
+  "forearm_len": 68,
+  "leg_len": 268,
+  "build": "broad_heavy_technician",
+  "posture_lean_deg": 1.5,
+  "jaw_style": "weathered_square",
+  "canvas_w": 680,
+  "canvas_h": 980,
+  "anchor_x": 340,
+  "anchor_y": 930
+}

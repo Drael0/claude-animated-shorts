@@ -1,0 +1,16 @@
+{
+  "schema_version": "2.0",
+  "character_id": "mira",
+  "display_name": "Mira",
+  "age": 22,
+  "role": "deuteragonist",
+  "occupation": "Gizemli radyo yayinindaki ses",
+  "personality": [
+    "sakin",
+    "kontrollu",
+    "gizemli_ama_insani",
+    "gozlemci"
+  ],
+  "series": "son_frekans",
+  "approved_base_ref": null
+}

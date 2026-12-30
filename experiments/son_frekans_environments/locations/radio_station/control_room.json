@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "location_id": "radio_station_control_room",
+  "display_name": "Eski Radyo İstasyonu — Ana Kontrol Odası",
+  "shared_palette_ref": "./shared_station_palette.json",
+  "character_lock_ref": "../../character_lock.json",
+  "room_bounds": {
+    "width_x": 6.4,
+    "height_y": 4.2,
+    "depth_z": 6.2,
+    "floor_y": 0.0
+  },
+  "layers": {
+    "background": ["sky_window_city", "rain_glass", "rear_studio_door", "acoustic_wall_panels", "tape_archive_shelf", "wall_clock"],
+    "midground": ["mixing_console_desk", "vintage_radio", "analog_mixer_board", "reel_to_reel_deck", "desk_lamp", "office_chair", "characters"],
+    "foreground": ["desk_front_drawers", "patch_bay_rack", "coiled_mic_cable", "notebook_mug_cassettes"]
+  },
+  "reusable_props": [
+    { "id": "vintage_radio", "pos": [0.58, 0.78, -0.32], "rot_y": 0.0 },
+    { "id": "analog_mixer", "pos": [-0.14, 0.78, -0.22], "rot_y": 0.0 },
+    { "id": "gooseneck_lamp", "pos": [-1.02, 0.78, -0.46], "rot_y": 0.0 },
+    { "id": "reel_to_reel_deck", "pos": [1.55, 0.78, -0.58], "rot_y": -0.35 },
+    { "id": "tape_shelf", "pos": [-2.72, 0.0, 1.35], "rot_y": 1.5708 },
+    { "id": "studio_door", "pos": [0.0, 0.0, 2.98], "rot_y": 3.1416 },
+    { "id": "wall_clock", "pos": [2.05, 2.68, -2.92], "rot_y": 0.0 }
+  ],
+  "character_anchors": {
+    "mira":  { "pos": [-0.88, 0.0, -1.22], "angle": "three_quarter", "pose": "listening", "emotion": "thoughtful" },
+    "aras":  { "pos": [0.0,   0.0, -1.16], "angle": "front",         "pose": "standing",  "emotion": "uneasy" },
+    "demir": { "pos": [0.88,  0.0, -1.26], "angle": "three_quarter", "pose": "standing",  "emotion": "suspicious" }
+  },
+  "lighting_presets": {
+    "night_watch": {
+      "bg": "#0F1620",
+      "fog": "#192533",
+      "fogDensity": 0.022,
+      "exposure": 1.04,
+      "on_air_active": false,
+      "hemi": { "sky": "#6A8FA8", "ground": "#2D241E", "intensity": 0.80 },
+      "lamp_key": { "color": "#F5BC68", "intensity": 3.8, "distance": 7.0, "position": [-1.25, 1.48, -0.25] },
+      "radio_glow": { "color": "#7FE0CA", "intensity": 1.65, "distance": 4.2, "position": [0.58, 1.08, 0.14] },
+      "window_rim": { "color": "#7FA4C2", "intensity": 1.35, "distance": 9.0, "position": [0.0, 2.25, -2.35] },
+      "front_bounce": { "color": "#5E544A", "intensity": 1.15, "distance": 5.5, "position": [0.0, 0.85, 1.65] },
+      "rear_sconce": { "color": "#E6B870", "intensity": 3.4, "distance": 7.5, "position": [0.35, 2.35, 1.95] }
+    },
+    "broadcast_live": {
+      "bg": "#15121A",
+      "fog": "#211920",
+      "fogDensity": 0.020,
+      "exposure": 1.06,
+      "on_air_active": true,
+      "hemi": { "sky": "#7D7A8E", "ground": "#362520", "intensity": 0.78 },
+      "lamp_key": { "color": "#F7C270", "intensity": 4.1, "distance": 7.2, "position": [-1.25, 1.48, -0.25] },
+      "radio_glow": { "color": "#86E2CD", "intensity": 1.35, "distance": 4.0, "position": [0.58, 1.08, 0.14] },
+      "window_rim": { "color": "#D94B43", "intensity": 2.4, "distance": 8.0, "position": [0.0, 2.95, -2.20] },
+      "front_bounce": { "color": "#6E5246", "intensity": 1.25, "distance": 5.5, "position": [0.0, 0.85, 1.65] },
+      "rear_sconce": { "color": "#D95648", "intensity": 1.55, "distance": 6.5, "position": [0.4, 2.35, 2.25] }
+    }
+  },
+  "cameras": {
+    "establishing_night": {
+      "label": "Genis Plan (3 Karakter + Kontrol Odasi)",
+      "fov": 66,
+      "position": [0.0, 1.56, 2.86],
+      "look_at": [0.0, 1.24, -1.16],
+      "focus_distance": 4.0,
+      "blur": 0.85,
+      "lighting": "night_watch",
+      "show_cast": ["mira", "aras", "demir"]
+    },
+    "desk_medium_aras": {
+      "label": "Orta Plan (Konsol + Aras + Radyo)",
+      "fov": 52,
+      "position": [0.16, 1.44, 2.22],
+      "look_at": [0.12, 1.18, -0.68],
+      "focus_distance": 2.95,
+      "blur": 1.2,
+      "lighting": "night_watch",
+      "show_cast": ["aras"]
+    },
+    "reverse_angle_booth": {
+      "label": "Ters Aci (Kapi + Bant Arsiv Rafi + Derinlik)",
+      "fov": 64,
+      "position": [0.55, 1.62, 0.25],
+      "look_at": [-0.95, 1.32, 2.45],
+      "focus_distance": 3.5,
+      "blur": 0.9,
+      "lighting": "night_watch",
+      "show_cast": []
+    },
+    "broadcast_live_mood": {
+      "label": "Aydinlatma Varyasyonu (CANLI YAYIN / ON-AIR)",
+      "fov": 66,
+      "position": [0.0, 1.56, 2.86],
+      "look_at": [0.0, 1.24, -1.16],
+      "focus_distance": 4.0,
+      "blur": 0.85,
+      "lighting": "broadcast_live",
+      "show_cast": ["mira", "aras", "demir"]
+    }
+  }
+}
